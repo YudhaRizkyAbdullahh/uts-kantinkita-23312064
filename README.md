@@ -28,3 +28,13 @@ Pengembangan KantinKita pada rilis pertama mencakup:
 - `docs/kebutuhan-nonfungsional.md` — Daftar kebutuhan nonfungsional yang terukur.
 - `docs/user-stories.md` — Kumpulan user story beserta prioritas dan rujukan Issue.
 - `docs/acceptance-criteria.md` — Kriteria penerimaan (acceptance criteria) untuk Issue terkait.
+
+## Cara Menggunakan Repositori
+1. **Clone repositori** ke komputer lokal:
+```bash
+git clone https://github.com/YudhaRizkyAbdullahh/uts-kantinkita-23312064.git
+cd uts-kantinkita-23312064
+```
+2. **Jelajahi dokumentasi proyek** di dalam folder `docs/` mulai dari `visi-produk.md`, `ruang-lingkup.md`, `pengguna.md`, `kebutuhan-fungsional.md`, `kebutuhan-nonfungsional.md`, `user-stories.md`, hingga `acceptance-criteria.md`.
+3. **Pantau daftar kebutuhan dan progres** melalui tab **Issues** di GitHub dengan menyaring berdasarkan label (`kk-fitur`, `kk-prioritas-tinggi`, `kk-status-backlog`, `kk-status-dikerjakan`).
+4. **Cek perubahan terbaru** dengan menjalankan `git pull origin main` dan periksa riwayat pembaruan dokumentasi melalui `git log --oneline`.
